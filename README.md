@@ -1,5 +1,7 @@
 # Shapewise
 
+<p align="center"><img src="Resources/AppIcon-1024.png" width="160" alt="Shapewise 아이콘"></p>
+
 파일을 꾹 눌러 끌면 바꿀 수 있는 형식이 커서 옆에 나타나는 앱입니다. 원하는 형식 위에 놓으면 바로 바뀝니다. 설정에서 `제자리에서 꾹 누르기`를 고르면 끌지 않고 누르고만 있어도 나타나며, 원하는 형식을 눌러 고릅니다. Mac판은 macOS 15 이상, Intel과 Apple Silicon을 지원합니다. Windows판은 Windows 10과 11(64비트)에서 실행하며, 바꿀 수 있는 형식은 [아래](#windows판)와 같습니다.
 
 ## 바꿀 수 있는 형식
