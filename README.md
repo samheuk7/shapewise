@@ -118,3 +118,12 @@ Shapewise의 코드는 [MIT](LICENSE)입니다. 앱에는 아래 프로그램이
 FFmpeg와 LAME은 앱과 연결하지 않은 별도 프로그램 `shapewise-media`로 들어 있습니다. 고친 부분은 없습니다. 소스 주소와 만드는 방법은 앱 안의 `licenses/build-engine.sh`에 있고, 소스는 릴리스의 `Shapewise-<버전>-engine-source.tar.gz`에도 들어 있습니다. 직접 만든 프로그램으로 바꿔 넣을 수 있습니다.
 
 office2pdf와 rhwp는 별도 프로그램 `shapewise-docs`에 들어 있습니다. 함께 쓰는 라이브러리의 이름, 소스 주소, 라이선스 전문은 `licenses/DocumentEngine.txt`에 있습니다. ravif와 calamine은 별도 프로그램 `shapewise-tools`에 들어 있고, 같은 내용이 `licenses/Tools.txt`에 있습니다.
+
+## 후원하기 (Support)
+
+Shapewise가 도움이 되셨다면 아래 링크를 통해 개발을 응원해 주세요.
+
+후원금은 Apple Developer Program 연간 멤버십($99/년)과 Windows 11 앱의 실제 환경 테스트·오류 재현을 위한 Windows 테스트 PC 마련, 지속적인 기능 개선에 사용합니다.
+
+- [GitHub Sponsors](https://github.com/sponsors/samheuk7)
+- [Buy Me a Coffee](https://buymeacoffee.com/sanbeom)
