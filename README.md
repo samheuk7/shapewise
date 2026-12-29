@@ -78,33 +78,12 @@
 - 창 바깥을 누르거나 Esc를 누르면 닫힙니다.
 - 이름보다 아이콘을 누르는 편이 좋습니다. 이름을 누르면 Finder가 이름 바꾸기를 시작할 수 있습니다.
 
-## 빌드
+## 오픈소스 고지 및 개인정보 처리방침
 
-Xcode가 필요합니다. 처음 빌드할 때는 `scripts/build-engine.sh`가 FFmpeg, LAME, libvpx, Vorbis, libwebp의 소스를 받아 컴파일하고, `scripts/build-docs.sh`가 문서 엔진을, `scripts/build-tools.sh`가 AVIF와 CSV를 저장하는 프로그램을 컴파일합니다. 문서 엔진은 오래 걸리며 디스크 공간도 몇 GB 필요합니다. 컴파일에 쓰는 Rust는 `vendor` 폴더 안에만 받습니다.
+- **개인정보 처리방침**: [PRIVACY.md](PRIVACY.md)
+- **저작권**: © 2026 TaeBeom Kim. All rights reserved. (실행 파일 배포 전용 저장소)
 
-```
-./build.sh
-build/Shapewise.app/Contents/MacOS/Shapewise --self-test
-swift test
-```
-
-`--self-test`는 임시 파일로 모든 변환을 실제로 해 봅니다. 시험 문서를 읽으므로 소스 폴더에서 실행합니다.
-
-앱 이름, 번들 ID, 버전은 `app.conf`에서 정합니다.
-
-## 배포
-
-1. `app.conf`의 버전을 올리고 `CHANGELOG.md`에 `## <버전>` 항목을 적은 뒤 커밋합니다.
-2. `v<버전>` 태그를 만들어 푸시합니다. 태그만 올려서는 배포되지 않습니다.
-3. 시험을 마친 Windows용 `Shapewise-<버전>-windows-x64.zip`을 `dist` 폴더에 넣습니다.
-4. `scripts/release-local.sh --check`로 올릴 파일과 설명을 확인합니다. 아무것도 올리지 않습니다.
-5. `scripts/release-local.sh v<버전>`을 실행합니다. 빌드하고 시험한 뒤 dmg와 엔진 소스 묶음을 공개 저장소(`app.conf`의 `RELEASE_REPO`)의 릴리스에 올립니다. `windows` 폴더가 있으면 Windows용 파일도 함께 올립니다.
-
-소스는 비공개 저장소에만 둡니다. 배포한 앱의 오류 기록을 읽으려면 `build/symbols/<버전>`을 보관합니다.
-
-## 라이선스
-
-Shapewise의 코드는 [MIT](LICENSE)입니다. 앱에는 아래 프로그램이 함께 들어 있고, 라이선스 전문은 앱 안의 `Contents/Resources/licenses`에 있습니다.
+앱에는 아래 오픈소스 프로그램이 함께 들어 있고, 라이선스 전문은 앱 안의 `Contents/Resources/licenses`에 있습니다.
 
 | 이름 | 쓰는 곳 | 라이선스 |
 |---|---|---|
